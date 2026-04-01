@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Searcher</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Buscador GitHub</h1>
+        <div class="search-box">
+            <input type="text" id="username" placeholder="Digite o usuário...">
+            <button onclick="searchProfile()">Buscar</button>
+        </div>
+
+        <div id="profile-card" class="hidden">
+            <div class="user-info">
+                <img id="avatar" src="" alt="Avatar">
+                <h2 id="name"></h2>
+                <p id="bio"></p>
+                <div id="stack-badge" class="badge"></div>
+            </div>
+            <div class="chart-container">
+                <canvas id="languagesChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
